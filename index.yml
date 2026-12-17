@@ -1,8 +1,8 @@
 layout: layouts/landing.vto
 title: Home
-description: Support for multiple file formats like Markdown, YAML, JavaScript, TypeScript, JSX, Nunjucks etc.
+description: The personnal website of tysufa, contains a few interesting projects and their documentation.
 header:
-  title: Philemon the <span>best</span> web developper
+  title: Welcome to <span>Arcalis</span>, my personal website.
 
 install:
   title: "Run the following to [setup Lume](./docs/overview/installation.md):"

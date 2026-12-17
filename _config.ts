@@ -33,7 +33,7 @@ const markdown = {
 
 const site = lume(
   {
-    location: new URL("https://lume.land"),
+    location: new URL("https://tysufa.com"),
   },
   { markdown },
 );

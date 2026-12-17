@@ -7,13 +7,13 @@ description: |
 sites:
   - title: Miska
     img: /img/showcase/miska.png
-    url: /projects_posts/test/
+    url: /docs/miska/about
     description: Sched ext scheduler for low pids
     code: https://github.com/tysufa/miska
 
   - title: Wishfs
     img: /img/showcase/wishfs.png
-    url: https://github.com/tysufa/wishfs
+    url: /docs/wishfs/about
     description: Filesystem adding extents to ouichefs (a ext2 like filesystem)
     code: https://github.com/tysufa/wishfs
 
@@ -26,14 +26,15 @@ sites:
   - title: Omega Race
     img: /img/showcase/omega_race_presentation.png
     url:  https://github.com/tysufa/omega_race
+    # url:  /projects_posts/test/
     description: Game created with the pygame library
     code: https://github.com/tysufa/omega_race
 
-  - title: Raycaster
-    img: /img/showcase/raycasting.png
-    url: https://github.com/tysufa/raycasting
-    description: Small raycaster made with python
-    code: https://github.com/tysufa/raycasting
+#  - title: Raycaster 
+#    img: /img/showcase/raycasting.png
+#    url: https://github.com/tysufa/raycasting
+#    description: Small raycaster made with python
+#    code: https://github.com/tysufa/raycasting
 
   - title: QFA
     img: /img/showcase/qfa.webp

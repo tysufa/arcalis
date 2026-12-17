@@ -2,9 +2,9 @@ openGraphLayout: /layouts/og.tsx
 metas:
   title: =title
   description: =description
-  twitter: "@misteroom"
-  image: /logo.png
+  # twitter: "@misteroom"
+  image: /img/logo.png
   color: "#141b1f"
-  icon: /apple-touch-icon.png
+  icon: /img/logo.png
   generator: true
-  fediverse: "@lume@fosstodon.org"
+  # fediverse: "@lume@fosstodon.org"
